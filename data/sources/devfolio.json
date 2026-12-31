@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "devfolio",
  "count": 3,
  "competitions": [
@@ -21,7 +21,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 243,
+   "participants": 261,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -49,7 +49,7 @@
    "deadline": "2027-01-15",
    "end": "2027-01-16",
    "signup": "open",
-   "participants": 1290,
+   "participants": 1427,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -75,7 +75,7 @@
    "deadline": "2026-12-24",
    "end": "2027-01-15",
    "signup": "open",
-   "participants": 29,
+   "participants": 47,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
